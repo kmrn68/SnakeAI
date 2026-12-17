@@ -30,8 +30,8 @@ The included model (3,000 training games), evaluated over 300 games on a 20x20 b
 Requires Python 3.12+.
 
 ```bash
-git clone <this-repository-url>
-cd <repository-folder>
+git clone https://github.com/kmrn68/SnakeAI.git
+cd SnakeAI
 python -m venv .venv
 
 # Windows
