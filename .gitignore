@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.spyproject/
+.vscode/
+.ipynb_checkpoints/
+backup_v1/
+*.tmp
+models/*_corrupted_*.pkl
+results/evaluation.csv
+results/training_plots.png
